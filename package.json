@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "typescript": "^5.2.2",
-    "vite": "^5.4.12"
+    "vite": "^8.4.3"
   },
   "dependencies": {
     "@webgpu/types": "^0.1.40"
